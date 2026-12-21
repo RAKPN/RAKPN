@@ -1,23 +1,34 @@
-## Hi there 👋
-<a href="https://gitcolors.vercel.app" target="_blank" rel="noopener">
-  <picture>
-    <source srcset="https://gitcolors.vercel.app/api/svg?username=RAKPN&color=ff2d95&theme=dark&mode=mono&preset=githubblue&animate=true&emptyColor=filled" media="(prefers-color-scheme: dark)" />
-    <source srcset="https://gitcolors.vercel.app/api/svg?username=RAKPN&color=ff2d95&theme=light&mode=mono&preset=githubblue&animate=true&emptyColor=filled" media="(prefers-color-scheme: light)" />
-    <img src="https://gitcolors.vercel.app/api/svg?username=RAKPN&color=ff2d95&theme=light&mode=mono&preset=githubblue&animate=true&emptyColor=filled" width="846" height="132" style="height:auto" />
-  </picture>
-</a>
+<h1>Akphinoun Rol (Rakpn) — Software Developer</h1>
 
-<!--
-**RAKPN/RAKPN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Akphinoun Rol, also known as Rakpn (RAKPN or rakpn), is a software developer currently studying at IT Step Academy. He focuses on web development, backend development, and Progressive Web Apps (PWAs), with project experience including Soundbook, NoteMe, and Nouri.
 
-Here are some ideas to get you started:
+He is currently learning systems programming with Rust and aims to expand his expertise into native Android application development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical focus
+
+- Web development
+- Backend development
+- Progressive Web Apps (PWA)
+- Cross-platform application development
+- Database management
+
+## Personal projects
+
+### Soundbook
+
+A music and playlist management application focused on organizing music collections, managing audio files, and improving the music listening experience.
+
+### NoteMe
+
+A cross-platform productivity application featuring digital whiteboards, note-taking, document viewing, scheduling, and offline functionality.
+
+### Nouri
+
+A fitness and nutrition tracking application currently in development, designed around workout management, calorie tracking, fitness progress, and cross-device synchronization.
+
+## Currently learning and exploring
+
+- Rust and systems programming
+- Native Android application development
+- Software architecture and system design
+- Scalable backend systems
